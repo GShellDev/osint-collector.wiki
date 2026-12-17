@@ -10,4 +10,4 @@
 | 0004 | Coleta via browser com Playwright | Chromium headless para páginas com JavaScript, só páginas públicas, robots.txt antes de navegar, bloqueio anti-bot encerra sem contorno. |
 | 0005 | Portas e adaptadores e integração | Hexagonal explícita, três portas com uso real, API/stdout/webhook como integração. |
 
-Ver [[Arquitetura]] e [[Metodologia-OSINT]].
+Ver [[Arquitetura]] e [[Metodologia‐OSINT]].
