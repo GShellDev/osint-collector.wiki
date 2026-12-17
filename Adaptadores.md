@@ -5,7 +5,7 @@
 Prefira o coletor mais simples que resolve: feed ou API antes de página; página antes de browser.
 
 ## Criar um adaptador coletor
-1. Justifique a fonte: pergunta que responde, é pública, termos permitem coleta automatizada? Registre a avaliação Admiralty inicial ([[Metodologia-OSINT]]).
+1. Justifique a fonte: pergunta que responde, é pública, termos permitem coleta automatizada? Registre a avaliação Admiralty inicial ([[Metodologia‐OSINT]]).
 2. Implemente `CollectorPort` (`name`, `version`, `description`, `async *collect(target, ctx)`).
 3. Use só `ctx.http` para requisições — é onde vivem robots.txt, rate limiting, timeout e User-Agent. Nunca `fetch` direto num coletor (exceção documentada: adaptador `browser`, ADR 0004).
 4. Sem bypass: 401/403/429 e bloqueios anti-bot são erros reportados.
