@@ -29,7 +29,7 @@ Só existem portas com uso real. CLI e API são chamadores do sistema montado pe
 Guia: [[Adaptadores]]. API pública: [[Integração]].
 
 ## Registro normalizado
-Cada registro carrega `id` estável (hash de fonte + URL + conteúdo), fonte, coletor com versão, `collectedAt`, título, conteúdo normalizado, `contentHash` e avaliação Admiralty opcional (ver [[Metodologia-OSINT]]). Conteúdo alterado gera registro novo; o histórico fica preservado.
+Cada registro carrega `id` estável (hash de fonte + URL + conteúdo), fonte, coletor com versão, `collectedAt`, título, conteúdo normalizado, `contentHash` e avaliação Admiralty opcional (ver [[Metodologia‐OSINT]]). Conteúdo alterado gera registro novo; o histórico fica preservado.
 
 ## Escala e evolução
 Decisões mínimas com gatilho de evolução em ADR: JSONL em vez de banco (0002), sem servidor HTTP/MCP nem agendador embutido (0005), parsers próprios sem dependências, Playwright só no adaptador browser com import dinâmico.
