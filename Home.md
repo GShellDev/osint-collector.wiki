@@ -6,7 +6,7 @@ Sistema de coleta **OSINT** (Open Source Intelligence) de fontes públicas — w
 
 ## Navegação
 - [[Arquitetura]] — portas, adaptadores, pipeline e formato do registro
-- [[Metodologia-OSINT]] — ciclo de inteligência, escala Admiralty, limites legais/éticos
+- [[Metodologia‐OSINT]] — ciclo de inteligência, escala Admiralty, limites legais/éticos
 - [[Adaptadores]] — guia para criar coletor, saída ou adaptador HTTP
 - [[Integração]] — API programática, stdout, webhook e JSONL
 - [[ADRs]] — índice das decisões arquiteturais
